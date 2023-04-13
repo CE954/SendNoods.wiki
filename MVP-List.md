@@ -1,4 +1,4 @@
-NoodL is a clone of an eCommerce website called Future Noodles. Users may purchase their products online through this site. 
+SendNoods is a clone of an eCommerce website called Future Noodles. Users may purchase their products online through this site. 
 
 ### 1. Hosting (4/21/23)
 
