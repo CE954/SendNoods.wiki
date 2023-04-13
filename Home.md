@@ -1,6 +1,6 @@
-Welcome to the NoodL wiki!
+Welcome to the SendNoods wiki!
 
-# NoodL (name not final) Design Documents
+# SendNoods (name not final) Design Documents
 
 *Insert live link here
 
