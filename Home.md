@@ -5,7 +5,7 @@ Welcome to the SendNoods wiki!
 *Insert live link here
 
 + [MVP List](mvp-list)
-+ [Database Schema](schema)
++ [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend)
 + [Backend Routes](backend)
