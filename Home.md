@@ -8,4 +8,4 @@ Welcome to the SendNoods wiki!
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
-+ [Frontend Routes and Components](frontend)
++ [Frontend Routes and Components](frontend-routes-and-components)
