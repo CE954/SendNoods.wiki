@@ -1,0 +1,14 @@
+- `/`
+  - Splash/HomePage
+- `/login`
+  - LoginForm
+- `/signup`
+  - SignupForm
+- `/products`
+  - ProductIndex
+    - ProductIndexItem
+- `/products/productId`
+  - ProductShow
+    - ReviewIndex
+- `/account`
+  - AccountInfo
