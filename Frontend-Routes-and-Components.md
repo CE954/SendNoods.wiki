@@ -12,3 +12,5 @@
     - ReviewIndex
 - `/account`
   - AccountInfo
+- `/about`
+  - AboutPage
