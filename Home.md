@@ -1,6 +1,6 @@
 Welcome to the SendNoods wiki!
 
-# SendNoods (name not final) Design Documents
+# SendNoods Design Documents
 
 *Insert live link here
 
